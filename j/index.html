@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Join on Roger</title>
+<meta name="description" content="Join a Roger event on an iPhone or in a browser. Nothing to install.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B0D10">
+<meta name="roger-relay" content="https://eventtalk-relay.megaplay.workers.dev">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css?6d6415bc">
+</head>
+<body>
+<main id="join" class="screen">
+  <p class="brand"><img src="../img/icon.svg" alt="" width="32" height="32">ROGER</p>
+  <h1 id="title">Join an event</h1>
+
+  <div id="android" hidden>
+    <a class="primary" id="openapp" href="#">Open in the Roger app</a>
+    <p class="note">No app yet? <a href="https://github.com/sms32/roger/releases/latest/download/Roger.apk">Download it</a>, then open this invitation again.</p>
+    <p class="or"><span>or join in this browser</span></p>
+  </div>
+
+  <form id="form" novalidate>
+    <label for="code">Event code</label>
+    <input id="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="14" placeholder="7K4M9-QX2TB" required>
+    <label for="name">Your name or role</label>
+    <input id="name" autocomplete="nickname" maxlength="24" required>
+    <p id="problem" class="problem" role="alert"></p>
+    <button class="primary" id="go" type="submit">Join</button>
+  </form>
+  <ul class="notes">
+    <li>Allow the microphone when asked. It is only sent while you hold the button.</li>
+    <li>The host needs internet turned on for the event.</li>
+    <li>Android phones in the event keep a recording of what is said for 7 days.</li>
+  </ul>
+</main>
+
+<main id="talk" class="screen" hidden>
+  <header>
+    <div><h1 id="event"></h1><p id="people"></p></div>
+    <button id="leave" class="small">Leave</button>
+  </header>
+  <div id="status" class="status" role="status" aria-live="polite"><small id="label"></small><strong id="who"></strong></div>
+  <button id="ptt" class="ptt" type="button" aria-describedby="hint">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="2" width="7" height="12" rx="3.5" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <span id="pttlabel">HOLD TO TALK</span>
+  </button>
+  <p id="hint" class="hint">Keep this page open and the screen on. You can't hear anyone while it is closed.</p>
+  <label class="volume">Voice <input id="volume" type="range" min="0" max="200" step="10" value="150"><output id="percent">150%</output></label>
+  <section aria-label="Recent talks"><h2>Recent talks</h2><ol id="recent"></ol><p id="none" class="hint">Nothing has been said yet.</p></section>
+</main>
+<noscript><p class="screen">Roger needs JavaScript.</p></noscript>
+<script type="module" src="app.js?4ad4d471"></script>
+</body>
+</html>

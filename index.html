@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROGER: the walkie-talkie app for event teams</title>
+<meta name="description" content="Roger turns your crew's phones into walkie-talkies. Hold a button and everyone hears you, with or without internet. Free, no accounts, Android and iPhone.">
+<meta name="theme-color" content="#34D17A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ROGER: the walkie-talkie app for event teams">
+<meta property="og:description" content="Hold a button, and the whole crew hears you. Works with no internet on Android. iPhones join in Safari. Free.">
+<meta property="og:url" content="https://sms32.github.io/roger/">
+<meta property="og:image" content="https://sms32.github.io/roger/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?ffef6c22">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head">
+  <div class="top wrap">
+    <a class="brand" href="#" aria-label="Roger, top of page">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="4"/><rect x="18" y="11" width="12" height="18" rx="5" fill="currentColor"/><path d="M14 25a10 10 0 0 0 20 0M24 35v3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      ROGER
+    </a>
+    <nav aria-label="Page sections">
+      <a href="#connect">How it connects</a>
+      <a href="#install">Android</a>
+      <a href="#iphone">iPhone</a>
+      <a href="#questions">Questions</a>
+      <a href="#team">Team</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="field">
+  <div class="hero wrap">
+    <div class="pitch">
+      <h1 data-reveal>Hold to talk. The whole crew hears&nbsp;you.</h1>
+      <p class="lead" data-reveal>Roger turns your team's phones into walkie-talkies. One Android phone makes the network, so it works where there is no signal and no internet. iPhones can join online.</p>
+      <div class="get" data-reveal>
+        <a class="download android" href="https://github.com/sms32/roger/releases/latest/download/Roger.apk" data-download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download for Android
+        </a>
+        <a class="download iphone" href="j/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.8" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10.5 18h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Join on iPhone
+        </a>
+      </div>
+      <p class="facts" data-reveal>Free. <b>Android:</b> version 0.3.0, 68 MB, Android 10 or newer. <b>iPhone:</b> opens in Safari, nothing to install.</p>
+    </div>
+
+    <div class="stage" data-reveal="zoom">
+      <i class="wave"></i><i class="wave"></i><i class="wave"></i>
+      <div class="phone demo" data-state="ready">
+        <div class="bar"><div><b>Youth Meet</b><span>Connected locally</span></div><button class="sound" type="button" aria-pressed="true">Sound on</button></div>
+        <div class="status" role="status"><small>LINE FREE</small><strong>Ready to talk</strong></div>
+        <button class="ptt" type="button" aria-label="Push to talk demo. Press and hold.">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="2" width="7" height="12" rx="3.5" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>HOLD TO TALK</span>
+        </button>
+        <p class="hint">Try it: press and hold. This demo plays radio sounds and records nothing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="film" id="film" aria-labelledby="film-title">
+  <div class="wrap">
+    <div class="film-head">
+      <h2 id="film-title" data-reveal>See one talk go round the crew</h2>
+      <p data-reveal>Anna holds the button. Every phone hears her, a dark screen lights its edges, and the words stay as text.</p>
+    </div>
+    <figure class="screen">
+      <video class="clip" muted loop playsinline preload="metadata" poster="media/demo-poster.webp" width="1280" height="720" aria-describedby="film-text">
+        <source src="media/demo.mp4" type="video/mp4">
+      </video>
+      <div class="film-controls">
+        <button class="film-play" type="button" aria-label="Pause video"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/><path class="i-play" d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></button>
+        <button class="film-sound" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path class="i-on" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="i-off" d="m16 9.5 5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Sound off</span></button>
+      </div>
+      <figcaption id="film-text" class="sr">A 12 second animation. Anna, the host, holds to talk and says "Doors open at six". Ben, Maya and David see that Anna is speaking, Cara's dark screen lights up around its edges, and the message appears as text. Then Ben answers "Copy, camera two is ready".</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="connect" id="connect">
+  <div class="wrap">
+    <h2 data-reveal>Three ways to connect</h2>
+    <p class="intro" data-reveal>The host picks one when creating the event. Everyone else scans a QR code to join.</p>
+    <div class="modes" data-reveal="stagger">
+      <article>
+        <svg viewBox="0 0 200 90" aria-hidden="true"><circle class="reach" cx="100" cy="45" r="42"/><g class="dev host"><rect x="93" y="32" width="14" height="26" rx="3"/></g><g class="dev"><rect x="64" y="24" width="10" height="19" rx="2.5"/><rect x="126" y="20" width="10" height="19" rx="2.5"/><rect x="120" y="54" width="10" height="19" rx="2.5"/><rect x="72" y="56" width="10" height="19" rx="2.5"/></g></svg>
+        <h3>Hotspot</h3>
+        <p>The host's phone makes its own Wi-Fi. Nothing else is needed.</p>
+        <dl><dt>Reach</dt><dd>About 50 m</dd><dt>Internet</dt><dd>Not needed</dd></dl>
+      </article>
+      <article>
+        <svg viewBox="0 0 200 90" aria-hidden="true"><path class="link" d="M100 45 30 25M100 45 30 66M100 45 170 25M100 45 170 66"/><rect class="router" x="78" y="38" width="44" height="15" rx="4"/><path class="link" d="M88 38V22M112 38V22"/><g class="dev"><rect x="24" y="14" width="12" height="22" rx="2.5"/><rect x="24" y="55" width="12" height="22" rx="2.5"/><rect x="164" y="14" width="12" height="22" rx="2.5"/></g><g class="dev host"><rect x="164" y="55" width="12" height="22" rx="2.5"/></g></svg>
+        <h3>Venue Wi-Fi</h3>
+        <p>Everyone joins the Wi-Fi that is already in the building.</p>
+        <dl><dt>Reach</dt><dd>As far as the Wi-Fi goes</dd><dt>Internet</dt><dd>Not needed</dd></dl>
+      </article>
+      <article>
+        <svg viewBox="0 0 200 90" aria-hidden="true"><path class="link dash" d="M26 45C60 2 140 2 174 45"/><circle class="router" cx="100" cy="13" r="8"/><g class="dev host"><rect x="18" y="45" width="16" height="30" rx="3.5"/></g><g class="dev"><rect x="166" y="45" width="16" height="30" rx="3.5"/></g></svg>
+        <h3>Internet</h3>
+        <p>For people in different places. Pick it and share the code, there is nothing to set up.</p>
+        <dl><dt>Reach</dt><dd>Anywhere with data</dd><dt>Internet</dt><dd>Needed</dd></dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="uses">
+  <div class="wrap">
+    <div class="use" data-reveal="stagger">
+      <div>
+        <h2>Missed it? Read it.</h2>
+        <p>Every talk is kept for seven days with its recording. On most phones with Android 13 or newer it is written out as text too.</p>
+        <p>When your screen is off, a notification shows who spoke and what they said. Tap it to open the full history.</p>
+      </div>
+      <div class="phone shot"><img src="img/history.webp" width="640" height="1387" loading="lazy" alt="Talk history screen: a list of who spoke, with the text of each message and a play button"></div>
+    </div>
+    <div class="use flip" data-reveal="stagger">
+      <div>
+        <h2>Loud enough for a loud room</h2>
+        <p>Push the incoming voice up to 200%. Roger uses the phone's full speaker volume while someone talks, then puts it back.</p>
+        <p>Radio static tells you someone is about to speak. Earphones always keep the volume you set.</p>
+      </div>
+      <div class="phone shot"><img src="img/volume.webp" width="640" height="1387" loading="lazy" alt="Audio screen: incoming voice slider at 200 percent, with switches for clearer voice and walkie-talkie static"></div>
+    </div>
+    <div class="use" data-reveal="stagger">
+      <div>
+        <h2>Screen off, still on the line</h2>
+        <p>When someone talks while your Android phone is dark, light runs around the edges of the screen and shows their name.</p>
+        <p>To answer, hold Volume Up for a second and talk. Some phones ignore the button when the screen is off. On those, Roger keeps the screen black instead, so the button still works.</p>
+      </div>
+      <div class="phone edge" role="img" aria-label="Dark phone screen with light moving around its edges. It says: Anna is speaking."><i></i><div><strong>Anna</strong><span>is speaking</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="wrap">
+    <h2 data-reveal>Android: install it in four steps</h2>
+    <div class="cols">
+      <ol class="steps">
+        <li><h3>Download the app</h3><p>Tap the button on your Android phone. Your browser may say this type of file can be harmful. Choose <b>Download anyway</b> if you trust whoever sent you here.</p></li>
+        <li><h3>Open the file</h3><p>Tap the finished download. If Android asks, allow installs from your browser, then go back and tap <b>Install</b>.</p></li>
+        <li><h3>Check the warning</h3><p>Roger isn't on Google Play, so Play Protect may say it doesn't know the developer. The choice to continue is under <b>More details</b>.</p></li>
+        <li><h3>Create or join an event</h3><p>Allow the microphone and notifications. One person taps <b>Create Event</b>, and everyone else scans their QR code.</p></li>
+      </ol>
+      <aside data-reveal="zoom">
+        <div class="qr"><svg role="img" aria-label="QR code that opens this page" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" shape-rendering="crispEdges"><path fill="#ffffff" d="M0 0h29v29H0z"/><path stroke="#06120B" d="M0 0.5h7m1 0h1m2 0h1m5 0h2m3 0h7M0 1.5h1m5 0h1m2 0h2m5 0h2m1 0h1m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m2 0h1m1 0h3m1 0h4m3 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h2m1 0h1m2 0h3m2 0h1m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h2m2 0h3m1 0h3m3 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m3 0h4m1 0h1m1 0h2m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h1m2 0h2m1 0h1m2 0h4M0 8.5h1m3 0h1m1 0h3m2 0h7m2 0h6m2 0h1M0 9.5h1m2 0h1m1 0h1m2 0h4m8 0h3m1 0h5M0 10.5h2m1 0h2m1 0h2m1 0h1m1 0h5m5 0h2m1 0h1m3 0h1M0 11.5h3m4 0h1m3 0h1m1 0h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2M2 12.5h1m1 0h4m3 0h3m3 0h1m1 0h2m2 0h1m3 0h1M0 13.5h5m2 0h1m1 0h6m1 0h3m3 0h1m1 0h5M0 14.5h4m2 0h1m1 0h4m4 0h1m1 0h1m1 0h1m3 0h3m1 0h1M2 15.5h1m1 0h2m1 0h2m1 0h2m2 0h1m2 0h2m1 0h2m1 0h1m3 0h2M1 16.5h1m2 0h3m1 0h3m1 0h6m1 0h1m1 0h1m1 0h1m3 0h1M0 17.5h4m1 0h1m2 0h1m2 0h1m6 0h1m3 0h4m1 0h2M4 18.5h1m1 0h1m1 0h8m2 0h1m3 0h1m3 0h1m1 0h1M2 19.5h1m1 0h1m2 0h1m2 0h2m1 0h1m1 0h4m5 0h1m2 0h2M0 20.5h4m1 0h2m2 0h1m1 0h1m1 0h1m3 0h1m2 0h6m2 0h1M8 21.5h1m3 0h3m1 0h1m1 0h3m3 0h1m3 0h1M0 22.5h7m1 0h3m5 0h5m1 0h1m1 0h3m1 0h1M0 23.5h1m5 0h1m2 0h1m1 0h1m2 0h1m2 0h4m3 0h1m2 0h1M0 24.5h1m1 0h3m1 0h1m1 0h1m2 0h5m1 0h1m1 0h7m1 0h2M0 25.5h1m1 0h3m1 0h1m4 0h3m5 0h3m5 0h1M0 26.5h1m1 0h3m1 0h1m2 0h4m1 0h2m3 0h1m1 0h1m3 0h4M0 27.5h1m5 0h1m4 0h1m5 0h1m1 0h3m2 0h2m1 0h2M0 28.5h7m1 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h2m2 0h1m2 0h1"/></svg>
+</div>
+        <p><b>On a computer?</b> Scan this with your phone to open the page there.</p>
+        <a class="download dark" href="https://github.com/sms32/roger/releases/latest/download/Roger.apk" data-download>Download for Android</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="iphones" id="iphone">
+  <div class="wrap">
+    <h2 data-reveal>iPhone: nothing to install</h2>
+    <div class="cols3" data-reveal="stagger">
+      <div><h3>Scan the host's code</h3><p>Point the iPhone camera at the QR code on the host's phone, or open the link they sent you.</p></div>
+      <div><h3>Join in Safari</h3><p>Enter your name, tap <b>Join</b> and allow the microphone.</p></div>
+      <div><h3>Hold to talk</h3><p>Keep the page open and the screen on. You hear everyone, and they hear you.</p></div>
+    </div>
+    <a class="download iphone" href="j/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.8" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10.5 18h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Join on iPhone</a>
+    <p class="facts">The iPhone needs internet, and the event needs an Android phone as host with internet allowed.</p>
+  </div>
+</section>
+
+<section class="questions" id="questions">
+  <div class="wrap narrow">
+    <h2 data-reveal>Questions</h2>
+    <details><summary>Does it work on iPhone?</summary><p>Yes, for joining. Point the iPhone camera at the host's QR code, or open the invitation link, and join in Safari. There is nothing to install. The iPhone needs internet, has to keep the page open with the screen on, and talks with the on-screen button. The host needs an Android phone and has to allow internet for the event.</p></details>
+    <details><summary>Can other people listen in?</summary><p>Voice is encrypted with a key made from the event code, so only people with the code can hear it. The host can approve each person, remove someone, or change the code during the event.</p></details>
+    <details><summary>Are conversations recorded?</summary><p>Yes, on the phones in the event, for seven days. They are not uploaded to a server. Each person can turn recording off on their own phone. Tell your team before you start.</p></details>
+    <details><summary>How do I use it over the internet?</summary><p>The host taps <b>Create Event</b>, then <b>Internet</b>, and shares the QR code, link or event code. Everyone joins with their own mobile data or Wi-Fi. A small relay server passes the encrypted voice between phones and can't hear it. Some college and office Wi-Fi blocks it, so use mobile data there.</p></details>
+    <details><summary>The button doesn't work with my screen off. What can I do?</summary><p>First install the newest version. During an event, open <b>Buttons</b>, leave <b>Keep the button ready</b> on, and tap every amber button there. On Xiaomi, Redmi, POCO, Vivo, iQOO, Oppo and Realme phones, also tap <b>Open app settings</b> and allow "Show on lock screen", "Open new windows while running in the background" and "Autostart". The names differ a little between phones. A black screen uses more battery than one that is off. <b>Run button test</b> tells you whether your phone needs it.</p></details>
+    <details><summary>Does everyone need the app?</summary><p>Everyone on Android does, in the same version. Send them the link to this page. iPhones join in the browser.</p></details>
+    <details><summary>What if the host's phone goes to sleep?</summary><p>The event keeps running until the host ends it. When Roger asks to run in the background, the host should tap <b>Allow</b>. If the host's phone loses power or network, everyone waits and reconnects once it is back. After a restart, the host opens Roger once and the same event continues.</p></details>
+    <details><summary>I have EventTalk. Is this the same app?</summary><p>Yes. EventTalk is now called Roger. Download it and install it over the old one: your settings and talk history stay. Update everyone before the next event.</p></details>
+    <details><summary>How do I check the file is the original?</summary><p>The SHA-256 of version 0.3.0 is:</p><code>a7ee5039ca54250f4feddb1d50221ae8f9283c1ca02f7643afe0e26e958403bf</code></details>
+  </div>
+</section>
+<section class="team" id="team" aria-labelledby="team-title">
+  <div class="wrap">
+    <h2 id="team-title" data-reveal>Made by</h2>
+    <p class="intro" data-reveal>Roger was designed and built by two developers.</p>
+    <ul class="people" data-reveal="stagger">
+      <li class="person">
+        <span class="mono" aria-hidden="true">SM</span>
+        <div>
+          <h3><a href="https://www.linkedin.com/in/sam-michael-s-81386b2b3" target="_blank" rel="noopener">Sam Michael S<span class="sr"> on LinkedIn (opens in a new tab)</span></a></h3>
+          <p>Developer</p>
+        </div>
+        <span class="li" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-1.9 3.77-1.9 4.03 0 4.37 2.45 4.37 5.63v5.77h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7v5.2h-4v-11Z"/></svg>LinkedIn</span>
+      </li>
+      <li class="person">
+        <span class="mono" aria-hidden="true">MM</span>
+        <div>
+          <h3><a href="https://www.linkedin.com/in/mekathoti-mahith/" target="_blank" rel="noopener">Mekathoti Mahith<span class="sr"> on LinkedIn (opens in a new tab)</span></a></h3>
+          <p>Developer</p>
+        </div>
+        <span class="li" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-1.9 3.77-1.9 4.03 0 4.37 2.45 4.37 5.63v5.77h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7v5.2h-4v-11Z"/></svg>LinkedIn</span>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big" data-reveal="words">Give the crew a channel.</p>
+    <div class="get"><a class="download android" href="https://github.com/sms32/roger/releases/latest/download/Roger.apk" data-download>Download for Android</a><a class="download iphone" href="j/">Join on iPhone</a></div>
+    <p class="facts">ROGER 0.3.0 · <a href="https://github.com/sms32/roger/releases">All versions</a></p>
+    <p class="credit">Made by <a href="https://www.linkedin.com/in/sam-michael-s-81386b2b3" target="_blank" rel="noopener">Sam Michael S</a> and <a href="https://www.linkedin.com/in/mekathoti-mahith/" target="_blank" rel="noopener">Mekathoti Mahith</a></p>
+  </div>
+</footer>
+<script src="app.js?1a3be2e5"></script>
+</body>
+</html>
