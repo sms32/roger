@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy: what ROGER shares</title>
+<meta name="description" content="What the ROGER app shares with its developers, what it never shares, who handles it and how to have it deleted.">
+<meta name="theme-color" content="#34D17A">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .text{padding-block:3rem 5rem}
+  .text h1{font-size:clamp(2.8rem,7vw,5rem);margin-bottom:1.2rem}
+  .text h2{font-size:clamp(1.7rem,3.5vw,2.2rem);margin:2.8rem 0 .8rem}
+  .text p,.text li{max-width:66ch}
+  .text p+p{margin-top:.8rem}
+  .text ul{margin:.6rem 0;padding-left:1.3rem;display:grid;gap:.45rem}
+  .text a{text-underline-offset:.2em}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head">
+  <div class="top wrap">
+    <a class="brand" href="../" aria-label="Roger, start page">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="4"/><rect x="18" y="11" width="12" height="18" rx="5" fill="currentColor"/><path d="M14 25a10 10 0 0 0 20 0M24 35v3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      ROGER
+    </a>
+  </div>
+</header>
+<main id="main" class="wrap narrow text">
+  <h1>What ROGER shares</h1>
+  <p>ROGER tells its developers how many people use the app and what goes wrong, so they can fix it. It never shares what you say. This page covers the Android app from version 0.4.0.</p>
+
+  <h2>Shared with the developers</h2>
+  <ul>
+    <li>A random number for this install. The app makes it on your phone, and it is not linked to your name, phone number or Google account.</li>
+    <li>The app version, phone model and Android version.</li>
+    <li>The days you use ROGER, and whether notifications are allowed.</li>
+    <li>How many events you host, on which day, and how many people join.</li>
+    <li>Crash reports when ROGER stops working: where in the app it happened and the state of the phone, such as its free memory.</li>
+  </ul>
+  <p>The app shows this list before it sends anything. The counting cannot be switched off separately. If you do not agree, please do not use the app.</p>
+
+  <h2>Never shared</h2>
+  <ul>
+    <li>Your voice, or the text of what was said.</li>
+    <li>Your name, other people's names, event names or event codes.</li>
+    <li>Your contacts or location.</li>
+  </ul>
+
+  <h2>What stays on the phones</h2>
+  <p>Talks are kept on the phones in the event for seven days, as a recording and as text. The developers cannot see them. Each person can switch recording off on their own phone.</p>
+  <p>In an event over the internet, a relay server passes the voice on while you talk. The voice is encrypted with the event code, so the relay cannot hear it.</p>
+  <p>Your phone turns talks into text by itself. Only if you allow online speech recognition in the talk settings may your phone's speech service, usually Google's, receive the recording.</p>
+
+  <h2>Who handles the shared data</h2>
+  <ul>
+    <li><b>Google Firebase</b> stores the numbers, delivers the developers' messages and collects the crash reports. For this, Firebase gives the app its own identifier. Google Analytics and advertising are not used.</li>
+    <li><b>Vercel</b> runs the developers' private portal. <b>Cloudflare</b> runs the relay.</li>
+    <li>Like every internet service, they see the internet address of your phone while it is connected. ROGER does not store it.</li>
+    <li>The QR scanner in the app is made by Google. It reads codes on your phone and may send Google technical information about how well it works.</li>
+  </ul>
+  <p>The data is used for nothing else, and it is not sold.</p>
+
+  <h2>How long it is kept</h2>
+  <p>The record of an install is deleted 12 months after it was last used, and the daily totals after 12 months. Google deletes crash reports after about 90 days.</p>
+
+  <h2>Messages from the developers</h2>
+  <p>The app can show news, such as a new version. You can switch this off at any time: in Android's settings for ROGER, open Notifications and switch off "News from ROGER".</p>
+
+  <h2>Deletion and questions</h2>
+  <p>In ROGER, tap the <b>i</b> at the top right of the home screen and copy your install number. Send it to <a href="mailto:sammichael216@gmail.com">sammichael216@gmail.com</a> and ask for deletion. If you keep using the app afterwards, a new record starts. Write to the same address with any question or complaint.</p>
+
+  <p class="facts" style="margin-top:3rem">ROGER is made by Sam Michael S and Mekathoti Mahith. Last changed on 13 December 2026.</p>
+</main>
+</body>
+</html>
