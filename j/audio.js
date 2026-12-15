@@ -42,8 +42,13 @@ export class PhoneAudio {
     this.speaker.port.onmessage = () => this.fx(this.close); // the talk has finished playing
     this.volume = new GainNode(ctx);
     const limiter = new DynamicsCompressorNode(ctx, { threshold: -14, knee: 6, ratio: 12, attack: 0.003, release: 0.12 });
-    [this.speaker, filter('lowpass', 7500), filter('highpass', 180), filter('peaking', 2800, 5, 0.9), this.volume, limiter, ctx.destination]
+    // For very noisy places: rounds off the tips of the waves, which makes room for more (as in the app's VoiceDsp.kt).
+    this.drive = new GainNode(ctx);
+    this.round = new WaveShaperNode(ctx);
+    this.curve = Float32Array.from({ length: 1025 }, (_, i) => { const x = ((i - 512) / 512) * 1.5; return 0.97 * (x - (x ** 3 * 4) / 27); });
+    [this.speaker, filter('lowpass', 7500), filter('highpass', 180), filter('peaking', 2800, 5, 0.9), this.volume, limiter, this.drive, this.round, ctx.destination]
       .reduce((a, b) => a.connect(b));
+    this.setVolume(1);
     this.open320 = staticBurst(ctx, 320, true);
     this.close = staticBurst(ctx, 200, false);
   }
@@ -107,9 +112,12 @@ export class PhoneAudio {
 
   // ---- listening
 
-  /** 0..2. Above 1 it gets louder in even steps, up to +15 dB; the limiter catches the peaks. */
+  /** 0..4. Above 1 it gets louder in even steps, up to +15 dB; the limiter catches the peaks. 2..4 is denser on top. */
   setVolume(v) {
-    this.volume.gain.value = v <= 1 ? v : 10 ** (((v - 1) * 15) / 20);
+    this.volume.gain.value = v <= 1 ? v : 10 ** (((Math.min(v, 2) - 1) * 15) / 20);
+    const loud = v > 2;
+    this.drive.gain.value = loud ? 10 ** (((v - 2) / 2) * (11 / 20)) / 1.5 : 1;
+    this.round.curve = loud ? this.curve : null;
     this.level = v;
   }
 

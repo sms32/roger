@@ -24,7 +24,7 @@ export async function loadOpus(bytes) {
 
   const resetEncoder = () => {
     OK(w.opus_encoder_init(encoder, RATE, 1, 2048)); // VOIP
-    w.opus_encoder_ctl_set(encoder, 4002, 24000); // bitrate
+    w.opus_encoder_ctl_set(encoder, 4002, 40000); // bitrate
     w.opus_encoder_ctl_set(encoder, 4010, 5); // complexity
     w.opus_encoder_ctl_set(encoder, 4012, 1); // each packet can repair the one before it
     w.opus_encoder_ctl_set(encoder, 4014, 8); // expected loss, percent
