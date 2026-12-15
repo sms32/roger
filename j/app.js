@@ -29,6 +29,42 @@ readInvitation();
 addEventListener('hashchange', () => { if (!radio) readInvitation(); });
 $('name').value = store.get('et-name') ?? '';
 
+// Events joined before, on this phone only: [{ code, event, relay }], newest first.
+const pastEvents = () => { try { return JSON.parse(store.get('et-past') ?? '[]').filter((p) => isCode(p.code)); } catch { return []; } };
+let lastCode = '', remembered = '';
+
+function rememberEvent(code, event, relay) {
+  if (remembered === code + event) return;
+  remembered = code + event;
+  store.set('et-past', JSON.stringify([{ code, event, relay }, ...pastEvents().filter((p) => p.code !== code && p.code !== lastCode)].slice(0, 5)));
+  lastCode = code; // a revoked code is replaced by the new one
+}
+
+function showPast() {
+  // An invitation was opened: that one is meant.
+  const list = invite ? [] : pastEvents();
+  $('past').hidden = !list.length;
+  $('pastlist').replaceChildren(...list.map((p) => {
+    const li = document.createElement('li');
+    const name = document.createElement('span');
+    name.textContent = p.event || showCode(p.code);
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'small';
+    b.textContent = 'Join';
+    b.setAttribute('aria-label', `Join ${name.textContent}`);
+    b.onclick = () => {
+      location.hash = `c=${p.code}&e=${encodeURIComponent(p.event)}&r=${encodeURIComponent(p.relay)}`;
+      readInvitation();
+      $('form').requestSubmit();
+    };
+    li.append(name, b);
+    return li;
+  }));
+}
+showPast();
+addEventListener('hashchange', () => { if (!radio) showPast(); });
+
 const supported = window.AudioWorkletNode && window.WebAssembly && window.WebSocket && crypto.subtle;
 if (!supported) {
   $('problem').textContent = 'This browser is too old for Roger. Update iOS, or use Safari.';
@@ -63,6 +99,7 @@ $('form').addEventListener('submit', async (e) => {
 });
 
 function begin(code, name) {
+  lastCode = remembered = '';
   line = { event: invite?.code === code ? invite.event : '', session: '', talk: 0, speaker: null, members: [] };
   talks = [];
   pressed = talking = asking = false;
@@ -101,6 +138,7 @@ function finish(reason) {
   $('talk').hidden = true;
   $('join').hidden = false;
   $('problem').textContent = reason;
+  showPast();
 }
 
 $('leave').addEventListener('click', async () => {
@@ -118,6 +156,7 @@ function onState(s) {
   const ended = before.speaker && (!s.speaker || s.talk !== before.talk);
   const started = s.speaker && (!before.speaker || s.talk !== before.talk);
   line = { ...s, event: s.event || before.event };
+  rememberEvent(radio.code, line.event, radio.relay);
   if (ended && before.speaker !== myId) audio.talkEnded();
   if (started) {
     const mine = s.speaker === myId;

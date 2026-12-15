@@ -56,3 +56,7 @@ h2{font-size:1rem;font-weight:600;color:var(--mute);margin-bottom:.5rem}
 #recent li{border-top:1px solid #262b31;padding:.7rem 0;overflow-wrap:anywhere}
 #recent b{font-weight:600}
 #recent time{color:var(--mute);font-size:.95rem;margin-left:.5rem}
+#pastlist{list-style:none;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+#pastlist li{display:flex;align-items:center;gap:1rem;padding:.6rem .6rem .6rem 1rem}
+#pastlist li+li{border-top:1px solid var(--line)}
+#pastlist span{flex:1;min-width:0;font-weight:600;overflow-wrap:anywhere}
